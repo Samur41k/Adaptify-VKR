@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adaptify — кабинет</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="app-body">
+  <aside class="sidebar">
+    <div class="sidebar-brand"><div class="brand-mark small">A</div><span>Adaptify</span></div>
+    <nav id="nav" class="nav-list"></nav>
+    <button id="logoutBtn" class="ghost-button">Выйти</button>
+  </aside>
+
+  <main class="workspace">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Digital onboarding navigator</p>
+        <h1 id="pageTitle">Панель</h1>
+      </div>
+      <div class="user-pill">
+        <img id="headerAvatar" alt="avatar" />
+        <div><strong id="headerName"></strong><span id="headerRole"></span></div>
+      </div>
+    </header>
+    <section id="app" class="content-grid"></section>
+  </main>
+
+  <div id="modal" class="modal hidden"><div class="modal-card"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div>
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "adaptify-onboarding-app",
+  "version": "1.0.0",
+  "description": "Adaptify — веб-приложение для адаптации новых сотрудников. HTML/CSS/Vanilla JS, Node.js/Express, PostgreSQL.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:seed": "node src/scripts/seed.js",
+    "check": "node --check src/server.js"
+  },
+  "keywords": [
+    "adaptify",
+    "onboarding",
+    "hr",
+    "mentor",
+    "postgresql",
+    "express",
+    "jwt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.1.1",
+    "pg": "^8.13.1",
+    "winston": "^3.17.0"
+  }
+}

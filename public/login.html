@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adaptify — вход</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="login-body">
+  <main class="login-shell">
+    <section class="login-hero">
+      <div class="brand-lockup">
+        <div class="brand-mark">A</div>
+        <span>Adaptify</span>
+      </div>
+      <h1>Путь адаптации сотрудников</h1>
+      <p>Задания, тесты, ачивки, лидерборд, уведомления и прозрачный контроль прогресса в одном интерфейсе.</p>
+      <div class="hero-metrics">
+        <div><strong>−40%</strong><span>рутинного контроля</span></div>
+        <div><strong>+15%</strong><span>удержания</span></div>
+        <div><strong>8 ч</strong><span>JWT-сессия</span></div>
+      </div>
+    </section>
+
+    <section class="auth-card" id="authCard">
+      <p class="eyebrow">Secure access</p>
+      <h2>Войти в систему</h2>
+      <form id="loginForm" class="form-stack">
+        <label>Логин или рабочая почта<input name="login" autocomplete="username" required placeholder="employee" /></label>
+        <label>Пароль<input name="password" type="password" autocomplete="current-password" required placeholder="Password123!" /></label>
+        <button class="primary-button" type="submit">Войти</button>
+      </form>
+      <button class="link-button" id="forgotButton">Забыли пароль?</button>
+      <div id="authMessage" class="message"></div>
+      <div class="demo-box">
+        <strong>Демо:</strong> admin / hr / mentor / employee / maria<br />
+        Пароль: <code>Password123!</code>
+      </div>
+    </section>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>
